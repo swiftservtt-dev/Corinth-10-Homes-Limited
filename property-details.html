@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Details - Corinth 10 Homes Limited</title>
+    <!-- Load Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white shadow-lg p-4">
+        <nav class="flex justify-between items-center max-w-7xl mx-auto px-4">
+            <!-- Company Logo and Name -->
+            <a href="index.html" class="flex items-center space-x-2 text-2xl font-bold">
+                <svg class="w-8 h-8 text-amber-700" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3zm0 2.6L18 11.5v7.5h-4v-6h-4v6H6V11.5L12 5.6z"/>
+                </svg>
+                <span class="text-amber-700">Corinth 10</span> <span class="text-stone-900">Homes Limited</span>
+            </a>
+            <div class="space-x-4 hidden md:flex">
+                <a href="index.html#about" class="text-stone-600 hover:text-stone-900 transition-colors duration-200">About</a>
+                <a href="index.html#communities" class="text-stone-600 hover:text-stone-900 transition-colors duration-200">Communities</a>
+                <a href="index.html#properties" class="text-stone-600 hover:text-stone-900 transition-colors duration-200">Properties</a>
+                <a href="index.html#testimonials" class="text-stone-600 hover:text-stone-900 transition-colors duration-200">Testimonials</a>
+                <a href="index.html#calculator" class="text-stone-600 hover:text-stone-900 transition-colors duration-200">Calculator</a>
+                <a href="index.html#contact" class="text-stone-600 hover:text-stone-900 transition-colors duration-200">Contact</a>
+                <a href="blog.html" class="text-stone-600 hover:text-stone-900 transition-colors duration-200">Blog</a>
+            </div>
+            <!-- Mobile menu button -->
+            <button id="mobile-menu-button" class="md:hidden text-stone-500 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 text-center">
+            <a href="index.html#about" class="block py-2 text-stone-600 hover:bg-stone-100 rounded-lg">About</a>
+            <a href="index.html#communities" class="block py-2 text-stone-600 hover:bg-stone-100 rounded-lg">Communities</a>
+            <a href="index.html#properties" class="block py-2 text-stone-600 hover:bg-stone-100 rounded-lg">Properties</a>
+            <a href="index.html#testimonials" class="block py-2 text-stone-600 hover:bg-stone-100 rounded-lg">Testimonials</a>
+            <a href="index.html#calculator" class="block py-2 text-stone-600 hover:bg-stone-100 rounded-lg">Calculator</a>
+            <a href="index.html#contact" class="block py-2 text-stone-600 hover:bg-stone-100 rounded-lg">Contact</a>
+            <a href="blog.html" class="block py-2 text-stone-600 hover:bg-stone-100 rounded-lg">Blog</a>
+        </div>
+    </header>
+
+    <main class="pt-24 pb-16 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div id="property-details">
+                <!-- Property details will be dynamically loaded here -->
+                <div class="text-center py-12">
+                    <p class="text-xl text-stone-600">Loading property details...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 p-6 text-center text-stone-400">
+        <p>&copy; 2025 Corinth 10 Homes Limited. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Sample property data
+        const properties = [
+            {
+                id: '1',
+                title: 'Elegant Family Home in St. Joseph',
+                location: 'St. Joseph, Trinidad and Tobago',
+                price: '$2,500,000 TTD',
+                beds: 4,
+                baths: 3,
+                sqft: '2,800',
+                description: `
+                    <p class="mb-4">This beautiful four-bedroom family home is nestled in the heart of St. Joseph. It features spacious living areas, a modern kitchen with high-end appliances, and a lush backyard perfect for entertaining. The master suite includes a private en-suite bathroom and a walk-in closet. Located in a safe and quiet neighborhood, it offers easy access to local schools, shopping centers, and major roadways.</p>
+                    <p class="mb-4">Key features include a two-car garage, a separate laundry room, and a beautifully landscaped front yard. The home is equipped with smart-home technology for added convenience and security.</p>
+                `,
+                images: [
+                    'https://placehold.co/800x600/b8b8b8/ffffff?text=Property+Image+1',
+                    'https://placehold.co/800x600/b8b8b8/ffffff?text=Property+Image+2',
+                    'https://placehold.co/800x600/b8b8b8/ffffff?text=Property+Image+3',
+                ]
+            },
+            {
+                id: '2',
+                title: 'Modern Condominium in Port of Spain',
+                location: 'Port of Spain, Trinidad and Tobago',
+                price: '$1,800,000 TTD',
+                beds: 2,
+                baths: 2,
+                sqft: '1,500',
+                description: `
+                    <p class="mb-4">Experience city living at its finest in this stylish two-bedroom, two-bathroom condominium. Situated in a prime location in Port of Spain, this unit offers breathtaking views of the city skyline and the Gulf of Paria. The open-concept living and dining area is perfect for modern living.</p>
+                    <p class="mb-4">Building amenities include a state-of-the-art gym, a rooftop swimming pool, and 24-hour security. This condo is an ideal choice for professionals or small families seeking convenience and luxury.</p>
+                `,
+                images: [
+                    'https://placehold.co/800x600/b8b8b8/ffffff?text=Property+Image+A',
+                    'https://placehold.co/800x600/b8b8b8/ffffff?text=Property+Image+B',
+                    'https://placehold.co/800x600/b8b8b8/ffffff?text=Property+Image+C',
+                ]
+            },
+            // Add more properties here...
+        ];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Get the property ID from the URL query parameter
+            const params = new URLSearchParams(window.location.search);
+            const propertyId = params.get('id');
+            const detailsContainer = document.getElementById('property-details');
+
+            if (propertyId) {
+                const property = properties.find(p => p.id === propertyId);
+                if (property) {
+                    const imageGalleryHtml = property.images.map(img => `
+                        <div class="aspect-w-4 aspect-h-3 overflow-hidden rounded-xl">
+                            <img src="${img}" alt="${property.title}" class="w-full h-full object-cover rounded-xl shadow-md transition-transform duration-300 hover:scale-105">
+                        </div>
+                    `).join('');
+
+                    detailsContainer.innerHTML = `
+                        <div class="max-w-4xl mx-auto">
+                            <a href="index.html#properties" class="inline-flex items-center text-stone-600 hover:text-stone-900 transition-colors duration-200 mb-6">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                                Back to Properties
+                            </a>
+                            <h1 class="text-4xl font-bold mb-2">${property.title}</h1>
+                            <p class="text-stone-500 text-lg mb-4">${property.location}</p>
+                            <span class="inline-block bg-amber-700 text-white text-xl font-bold py-2 px-6 rounded-full shadow-lg mb-6">${property.price}</span>
+
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-8">
+                                <div class="flex items-center space-x-2 text-stone-700">
+                                    <svg class="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                                    <span>${property.beds} Beds</span>
+                                </div>
+                                <div class="flex items-center space-x-2 text-stone-700">
+                                    <svg class="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2-3-.895-3-2 1.343-2 3-2z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 18v-1a4 4 0 00-4-4H8a4 4 0 00-4 4v1"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 12a5 5 0 015 5v2m-5-5a5 5 0 01-5 5v2"></path></svg>
+                                    <span>${property.baths} Baths</span>
+                                </div>
+                                <div class="flex items-center space-x-2 text-stone-700">
+                                    <svg class="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12.79A9 9 0 1111.21 3m2.77 5.25L12 10l-1.98 1.98M12 10.75V15M10.02 8.75L12 10l1.98 1.98"></path></svg>
+                                    <span>${property.sqft} SqFt</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Image Gallery -->
+                            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                                ${imageGalleryHtml}
+                            </div>
+                            
+                            <h2 class="text-3xl font-bold mb-4">Description</h2>
+                            <div class="prose max-w-none text-stone-700 leading-relaxed">
+                                ${property.description}
+                            </div>
+
+                            <a href="index.html#contact" class="mt-8 inline-block bg-amber-700 hover:bg-amber-800 text-white font-semibold py-4 px-10 rounded-lg transition-colors duration-300 shadow-lg text-center">Contact Us to Inquire</a>
+                        </div>
+                    `;
+                } else {
+                    detailsContainer.innerHTML = `
+                        <div class="text-center py-12">
+                            <h2 class="text-3xl font-bold text-red-600">Property Not Found</h2>
+                            <p class="mt-4 text-lg text-stone-600">The property you are looking for does not exist. Please check the URL and try again.</p>
+                            <a href="index.html#properties" class="mt-8 inline-block bg-amber-700 hover:bg-amber-800 text-white font-semibold py-3 px-8 rounded-lg transition-colors duration-300 shadow-lg">Back to Properties</a>
+                        </div>
+                    `;
+                }
+            } else {
+                detailsContainer.innerHTML = `
+                    <div class="text-center py-12">
+                        <h2 class="text-3xl font-bold text-red-600">Invalid URL</h2>
+                        <p class="mt-4 text-lg text-stone-600">This page is for displaying specific property details. Please navigate from the main properties section to view a property.</p>
+                        <a href="index.html#properties" class="mt-8 inline-block bg-amber-700 hover:bg-amber-800 text-white font-semibold py-3 px-8 rounded-lg transition-colors duration-300 shadow-lg">Back to Properties</a>
+                    </div>
+                `;
+            }
+
+            // Toggle mobile menu
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
